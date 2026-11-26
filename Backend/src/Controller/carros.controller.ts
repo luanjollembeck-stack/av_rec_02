@@ -33,7 +33,7 @@ class CarrosController {
     }
     async update(req: Request<{id: string},CreateCarros> , res: Response) {
         try {
-            const carrosAtualizado = await carrosService.update(req.params.id, req.body)
+            const carroasAtualizado = await carrosService.update(req.params.id, req.body)
             return res.json(carrosAtualizado)
         } catch (error) {
             console.error(error);
